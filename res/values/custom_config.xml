@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <!-- Show battery information -->
+    <bool name="config_show_battery_info" translatable="false">true</bool>
+
+    <!-- Show battery cycle count -->
+    <bool name="config_show_battery_cycle_count" translatable="false">true</bool>
+
+    <!-- Indicates whether device has a front facing fingerprint sensor (not udfps). -->
+    <bool name="config_is_front_facing_fps" translatable="false">false</bool>
+
+    <!-- Indicates whether device has a side mounted fingerprint sensor,
+         but a dedicated one, i.e. not embedded in the power button. -->
+    <bool name="config_is_side_fps" translatable="false">false</bool>
+
+    <!-- Uses the legacy UDFPS enrollment UI with side text instead of a footer button. -->
+    <bool name="config_useLegacyUdfpsUi" translatable="false">false</bool>
+
+    <!-- Show advanced refresh rate option -->
+    <bool name="config_show_advanced_refresh_rate" translatable="false">true</bool>
+
+    <!-- List of system apps that are allowed to configure per-app settings -->
+    <string-array name="config_perAppConfAllowedSystemApps" translatable="false">
+        <item>com.android.chrome</item>
+        <item>com.android.vending</item>
+        <item>com.oneplus.gallery</item>
+        <item>com.google.android.apps.docs</item>
+        <item>com.google.android.apps.nbu.files</item>
+        <item>com.google.android.apps.photos</item>
+        <item>com.google.android.apps.recorder</item>
+        <item>com.google.android.calculator</item>
+        <item>com.google.android.calendar</item>
+        <item>com.google.android.gm</item>
+    </string-array>
+
+    <!-- Show Now Playing -->
+    <bool name="config_show_now_playing">false</bool>
+
+    <!-- Show high touch polling rate option -->
+    <bool name="config_supportHighTouchRate" translatable="false">false</bool>
+
+    <!-- Allow devices override audio panel location to the left side -->
+    <bool name="config_audioPanelOnLeftSide" translatable="false">false</bool>
+
+    <!-- Default volume panel location: "0" = Right, "1" = Left. -->
+    <string name="config_audioPanelDefault" translatable="false">0</string>
+    
+    <!-- Show haptic styles -->
+    <bool name="config_supportHapticProfiles" translatable="false">false</bool>
+</resources>
